@@ -1,4 +1,4 @@
-# Diseño y Validación de Conectividad en IoT con Packet Tracer 🌐
+# 🌐 Diseño y Validación de Conectividad en IoT con Packet Tracer
 
 ## 👨‍💻 Autores  
 
