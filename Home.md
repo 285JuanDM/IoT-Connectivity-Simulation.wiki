@@ -10,6 +10,6 @@
 
 ## 📑 Índice
 
-1. [Descripción general del diseño](./1.-Descripción general del diseño)
-2. [Solución Propuesta](./2.-Solución-propuesta)
-3. [Desarrollo e Implementación](./3.-Desarrollo-e-Implementación)
+1. [Descripción general del diseño](./1.-Descripción-general-del-diseño)
+2. [Proceso de Validación](./2.-Proceso-de-Validación/)
+3. [Referencias de apoyo](./3.-Referencias-de-apoyo)
