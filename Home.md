@@ -21,9 +21,10 @@
 **Lugar:** [Ciudad, País]  
 
 ### Responsables  
-- **Nombre del Responsable 1** – [Cargo]  
-- **Nombre del Responsable 2** – [Cargo]  
-- **Institución/Empresa:** [Nombre de la Institución o Empresa]  
+- **Santiago Andrés Araque** – Estudiante Pregrado Ingeniería Informática
+- **Camilo Arciniegas** – Estudiante Pregrado Ingeniería Informática
+- **Juan David Moreno** – Estudiante Pregrado Ingeniería Informática
+- **Institución/Empresa:** Universidad de la Sabana
 
 ---
 
@@ -56,9 +57,10 @@ Las partes involucradas en el proyecto se comprometen a:
 ### 5. FIRMAS DE RESPONSABILIDAD  
 | Nombre | Cargo | Firma |  
 |--------|--------|--------|  
-| [Nombre Responsable 1] | [Cargo] | ___________ |  
-| [Nombre Responsable 2] | [Cargo] | ___________ |  
-| [Supervisor/Tutor] | [Cargo] | ___________ |  
+| Santiago Andrés Araque | Estudiante Pregrado | ___________ |  
+| Camilo ArciniegaS | Estudiante Pregrado | ___________ |  
+| Juan David Moreno   | Estudiante Pregrado | ___________ |  
+| [Supervisor/Tutor] | Docente | ___________ |  
 
 ---
 
