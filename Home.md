@@ -13,3 +13,6 @@
 1. [Descripción general del diseño](./1.-Descripción-general-del-diseño)
 2. [Proceso de Validación](./2.-Proceso-de-Validación/)
 3. [Referencias de apoyo](./3.-Referencias-de-apoyo)
+
+## Acta de Responsabilidad
+
