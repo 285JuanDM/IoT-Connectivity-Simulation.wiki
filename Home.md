@@ -32,15 +32,15 @@
 El presente documento tiene como finalidad formalizar el compromiso de los responsables en el desarrollo e implementación del proyecto **"IoT Connectivity Simulation"**, asegurando el cumplimiento de los estándares técnicos y operativos definidos en la documentación del proyecto.  
 
 ### 2. ALCANCE DEL PROYECTO  
-El proyecto consiste en la simulación de conectividad IoT utilizando herramientas de diseño y validación tecnológica. Se aplican procesos de validación y conectividad para garantizar la interoperabilidad y correcto funcionamiento de dispositivos IoT en entornos simulados.  
+El proyecto implica la simulación de la conexión de IoT mediante el uso de herramientas para el diseño y la validación tecnológica. Se llevan a cabo procedimientos de validación y conexión para asegurar que los dispositivos IoT funcionen de manera correcta e interoperable en ambientes simulados.   
 
 ### 3. RESPONSABILIDADES DE LOS INVOLUCRADOS  
 
 #### 3.1. Responsabilidades del Equipo de Desarrollo  
-- Diseñar e implementar el modelo de simulación conforme a los lineamientos del proyecto.  
-- Asegurar la correcta conectividad entre dispositivos IoT en el entorno simulado.  
+- Diseñar e implementar el modelo de simulación teniendo en cuenta a los lineamientos del proyecto.  
+- Asegurar la correcta conectividad entre los dispositivos IoT en el entorno simulado.  
 - Documentar el proceso de validación y pruebas realizadas.  
-- Informar sobre cualquier inconveniente técnico que pueda comprometer el éxito del proyecto.  
+- Informar sobre cualquier inconveniente o problema técnico que pueda comprometer el éxito del proyecto.  
 
 #### 3.2. Responsabilidades del Supervisor/Tutor  
 - Brindar orientación técnica sobre la implementación del proyecto.  
@@ -60,7 +60,7 @@ Las partes involucradas en el proyecto se comprometen a:
 | Santiago Andrés Araque | Estudiante Pregrado | ___________ |  
 | Camilo Arciniegas | Estudiante Pregrado | ___________ |  
 | Juan David Moreno   | Estudiante Pregrado | ___________ |  
-| [Supervisor/Tutor] | Docente | ___________ |  
+| Juan Manuel Lopez King | Docente | ___________ |  
 
 ---
 
