@@ -58,7 +58,7 @@ Las partes involucradas en el proyecto se comprometen a:
 | Nombre | Cargo | Firma |  
 |--------|--------|--------|  
 | Santiago Andrés Araque | Estudiante Pregrado | ___________ |  
-| Camilo ArciniegaS | Estudiante Pregrado | ___________ |  
+| Camilo Arciniegas | Estudiante Pregrado | ___________ |  
 | Juan David Moreno   | Estudiante Pregrado | ___________ |  
 | [Supervisor/Tutor] | Docente | ___________ |  
 
