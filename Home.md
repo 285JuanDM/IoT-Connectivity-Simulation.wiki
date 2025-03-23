@@ -14,52 +14,62 @@
 2. [Proceso de Validación](./2.-Proceso-de-Validación/)
 3. [Referencias de apoyo](./3.-Referencias-de-apoyo)
 
-## Acta de Responsabilidad
+<br>
 
-### Proyecto: IoT Connectivity Simulation  
+# 📄 Acta de Responsabilidad
+
+## Proyecto: IoT Connectivity Simulation
 **Fecha:** [28/03/2025]  
 **Lugar:** [Universidad de la Sabana, Chía, Colombia]  
 
-### Responsables  
-- **Santiago Andrés Araque** – Estudiante Pregrado Ingeniería Informática
-- **Camilo Arciniegas** – Estudiante Pregrado Ingeniería Informática
-- **Juan David Moreno** – Estudiante Pregrado Ingeniería Informática
-- **Institución/Empresa:** Universidad de la Sabana
+## 1. RESPONSABLES  
+- **Santiago Andrés Araque** – Estudiante Pregrado Ingeniería Informática  
+- **Camilo Arciniegas** – Estudiante Pregrado Ingeniería Informática  
+- **Juan David Moreno** – Estudiante Pregrado Ingeniería Informática  
+- **Institución:** Universidad de la Sabana  
 
----
+## 2. OBJETO DEL ACTA  
+El presente documento tiene como finalidad formalizar el compromiso de los responsables en el desarrollo e implementación del proyecto "IoT Connectivity Simulation", asegurando el cumplimiento de los estándares técnicos y operativos definidos en la documentación del proyecto.  
 
-### 1. OBJETO DEL ACTA  
-El presente documento tiene como finalidad formalizar el compromiso de los responsables en el desarrollo e implementación del proyecto **"IoT Connectivity Simulation"**, asegurando el cumplimiento de los estándares técnicos y operativos definidos en la documentación del proyecto.  
+## 3. ALCANCE DEL PROYECTO  
+El proyecto implica la simulación de la conexión de IoT mediante el uso de herramientas para el diseño y la validación tecnológica. Se llevan a cabo procedimientos de validación y conexión para asegurar que los dispositivos IoT funcionen de manera correcta e interoperable en ambientes simulados.  
 
-### 2. ALCANCE DEL PROYECTO  
-El proyecto implica la simulación de la conexión de IoT mediante el uso de herramientas para el diseño y la validación tecnológica. Se llevan a cabo procedimientos de validación y conexión para asegurar que los dispositivos IoT funcionen de manera correcta e interoperable en ambientes simulados.   
+## 4. RESPONSABILIDADES DE LOS INVOLUCRADOS  
 
-### 3. RESPONSABILIDADES DE LOS INVOLUCRADOS  
+### 4.1. Responsabilidades del Equipo de Desarrollo  
+Cada miembro del equipo asume las siguientes funciones específicas:  
 
-#### 3.1. Responsabilidades del Equipo de Desarrollo  
-- Diseñar e implementar el modelo de simulación teniendo en cuenta a los lineamientos del proyecto.  
-- Asegurar la correcta conectividad entre los dispositivos IoT en el entorno simulado.  
-- Documentar el proceso de validación y pruebas realizadas.  
-- Informar sobre cualquier inconveniente o problema técnico que pueda comprometer el éxito del proyecto.  
+- **Juan David Moreno:** Desarrollo del modelo de simulación, asegurando la integración de los dispositivos IoT y la correcta configuración de la conectividad.  
+- **Camilo Arciniegas:** Validación y pruebas del sistema simulado, identificación de fallos y optimización del rendimiento.  
+- **Santiago Andrés Araque:** Documentación técnica del proceso de desarrollo, pruebas y resultados, asegurando el cumplimiento de estándares de calidad.  
 
-#### 3.2. Responsabilidades del Supervisor/Tutor  
-- Brindar orientación técnica sobre la implementación del proyecto.  
-- Verificar el cumplimiento de los objetivos y estándares de calidad.  
-- Evaluar la funcionalidad y operatividad del sistema simulado.  
+Además, el equipo en conjunto deberá:  
+- Diseñar e implementar el modelo de simulación respetando los lineamientos del proyecto.  
+- Asegurar la correcta interoperabilidad y comunicación entre los dispositivos IoT.  
+- Informar al supervisor/tutor sobre cualquier inconveniente técnico.  
+- Mantener registros detallados de pruebas y resultados obtenidos.  
 
-### 4. COMPROMISO Y CONFIDENCIALIDAD  
+### 4.2. Responsabilidades del Supervisor/Tutor  
+- Brindar asesoría y supervisión en la implementación del modelo de simulación.  
+- Revisar periódicamente el avance del proyecto y proporcionar retroalimentación.  
+- Evaluar la funcionalidad del sistema y validar el cumplimiento de los objetivos establecidos.  
+
+## 5. COMPROMISO
 Las partes involucradas en el proyecto se comprometen a:  
-- Cumplir con los plazos establecidos para cada fase del proyecto.  
-- Garantizar la integridad y seguridad de la información generada.  
-- No divulgar información confidencial del proyecto sin autorización.  
-- Asegurar que el desarrollo del proyecto respete los principios de ética y profesionalismo.  
 
-### 5. FIRMAS DE RESPONSABILIDAD  
-| Nombre | Cargo | Firma |  
-|--------|--------|--------|  
-| Santiago Andrés Araque | Estudiante Pregrado | ___________ |  
-| Camilo Arciniegas | Estudiante Pregrado | ___________ |  
-| Juan David Moreno   | Estudiante Pregrado | ___________ |  
+- Participar activamente en el desarrollo y ejecución del proyecto.  
+- Colaborar en la solución de problemas técnicos y de implementación.  
+- Asistir a reuniones y actividades relacionadas con el proyecto.  
+- Cumplir con las entregas y plazos establecidos en el cronograma.  
+- Mantener una comunicación efectiva dentro del equipo y con el supervisor.  
+
+## 6. FIRMAS DE RESPONSABILIDAD  
+
+| Nombre | Cargo | Firma |
+|--------|--------|--------|
+| Santiago Andrés Araque | Estudiante Pregrado | ___________ |
+| Camilo Arciniegas | Estudiante Pregrado | ___________ |
+| Juan David Moreno | Estudiante Pregrado | ___________ |
 
 ---
 
