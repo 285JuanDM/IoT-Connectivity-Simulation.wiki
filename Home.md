@@ -17,8 +17,8 @@
 ## Acta de Responsabilidad
 
 ### Proyecto: IoT Connectivity Simulation  
-**Fecha:** [Día/Mes/Año]  
-**Lugar:** [Ciudad, País]  
+**Fecha:** [28/03/2025]  
+**Lugar:** [Universidad de la Sabana, Chía, Colombia]  
 
 ### Responsables  
 - **Santiago Andrés Araque** – Estudiante Pregrado Ingeniería Informática
@@ -60,7 +60,6 @@ Las partes involucradas en el proyecto se comprometen a:
 | Santiago Andrés Araque | Estudiante Pregrado | ___________ |  
 | Camilo Arciniegas | Estudiante Pregrado | ___________ |  
 | Juan David Moreno   | Estudiante Pregrado | ___________ |  
-| Juan Manuel Lopez King | Docente | ___________ |  
 
 ---
 
