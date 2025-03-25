@@ -47,12 +47,7 @@ Además, el equipo en conjunto deberá:
 - Diseñar e implementar el modelo de simulación respetando los lineamientos del proyecto.  
 - Asegurar la correcta interoperabilidad y comunicación entre los dispositivos IoT.  
 - Informar al supervisor/tutor sobre cualquier inconveniente técnico.  
-- Mantener registros detallados de pruebas y resultados obtenidos.  
-
-### 4.2. Responsabilidades del Supervisor/Tutor  
-- Brindar asesoría y supervisión en la implementación del modelo de simulación.  
-- Revisar periódicamente el avance del proyecto y proporcionar retroalimentación.  
-- Evaluar la funcionalidad del sistema y validar el cumplimiento de los objetivos establecidos.  
+- Mantener registros detallados de pruebas y resultados obtenidos.   
 
 ## 5. COMPROMISO
 Las partes involucradas en el proyecto se comprometen a:  
