@@ -60,11 +60,11 @@ Las partes involucradas en el proyecto se comprometen a:
 
 ## 6. FIRMAS DE RESPONSABILIDAD  
 
-| Nombre | Cargo | Firma |
-|--------|--------|--------|
-| Santiago Andrés Araque | Estudiante Pregrado | ___________ |
-| Camilo Arciniegas | Estudiante Pregrado | ___________ |
-| Juan David Moreno | Estudiante Pregrado | ___________ |
+| Nombre | Cargo |
+|--------|--------|
+| Santiago Andrés Araque | Estudiante Pregrado |
+| Camilo Arciniegas | Estudiante Pregrado |
+| Juan David Moreno | Estudiante Pregrado |
 
 ---
 
